@@ -134,16 +134,13 @@ The project includes adapters for public information sources such as:
 
 ## Application flow
 
-```mermaid
-flowchart LR
-    A[Search or select a destination] --> B[Display destination on 2D map]
-    B --> C[Resolve entrance and nearest waypoints]
-    C --> D[Calculate local route]
-    D --> E[Store route for AR scene]
-    E --> F[Guide user using GPS, compass and 3D arrow]
-    F --> G[Advance or resynchronise waypoints]
-    G --> H[Detect arrival]
-```
+1. The user searches for or selects a destination.
+2. The destination is displayed on the interactive 2D map.
+3. The application resolves the most suitable entrance and nearby waypoints.
+4. A local route is calculated using the campus waypoint graph.
+5. The route is transferred to the AR scene.
+6. The user is guided using GPS, compass data and a 3D directional arrow.
+7. The route advances dynamically until the destination is reached.
 
 ## Architecture
 
