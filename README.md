@@ -30,23 +30,31 @@ The application combines several functional modules into one coherent flow:
 
 <table>
   <tr>
-    <td align="center" width="50%">
-      <img src="docs/screenshots/ai-live-information.png" alt="Campus USV contextual AI assistant showing live Auditorium information" width="245" />
-      <br><sub><b>Contextual AI assistant</b><br>Campus-specific answers, follow-up context and direct navigation actions.</sub>
+    <td align="center" width="33%">
+      <img src="docs/screenshots/home-screen.png" alt="Campus USV home screen" width="220" />
+      <br><sub><b>Home screen</b><br>Main access to the 2D map, AR navigation and AI assistant.</sub>
     </td>
-    <td align="center" width="50%">
-      <img src="docs/screenshots/ar-route-guidance.png" alt="Campus USV augmented-reality route guidance towards Building C" width="245" />
-      <br><sub><b>AR route guidance</b><br>3D direction arrow, waypoint breadcrumbs, remaining distance and route progress.</sub>
+    <td align="center" width="33%">
+      <img src="docs/screenshots/interactive-2d-route.png" alt="Campus USV interactive 2D map with a calculated route" width="220" />
+      <br><sub><b>Interactive 2D map</b><br>Destination selection, local route preview and transition to AR.</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="docs/screenshots/ar-route-guidance.jpg" alt="Campus USV augmented-reality guidance towards Building C" width="220" />
+      <br><sub><b>AR route guidance</b><br>Outdoor guidance using distance, route progress and waypoint breadcrumbs.</sub>
     </td>
   </tr>
   <tr>
-    <td align="center" width="50%">
-      <img src="docs/screenshots/map-route-preview.png" alt="Campus USV 2D map route preview with AR navigation action" width="285" />
-      <br><sub><b>Interactive 2D map</b><br>Local route preview and direct transition to augmented-reality navigation.</sub>
+    <td align="center" width="33%">
+      <img src="docs/screenshots/arrival-confirmation.jpg" alt="Campus USV destination arrival confirmation" width="220" />
+      <br><sub><b>Arrival confirmation</b><br>Clear destination feedback after the final route segment.</sub>
     </td>
-    <td align="center" width="50%">
-      <img src="docs/screenshots/ai-location-actions.png" alt="Campus USV assistant identifying Building A and offering map and navigation actions" width="285" />
-      <br><sub><b>Location identification and actions</b><br>Entity recognition with “Show on map” and “Start navigation” options.</sub>
+    <td align="center" width="33%">
+      <img src="docs/screenshots/ai-location-actions.jpg" alt="Campus USV conversational assistant identifying Auditorium Joseph Schmidt" width="220" />
+      <br><sub><b>Location identification</b><br>Campus entity recognition with map and navigation actions.</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="docs/screenshots/ai-contextual-schedule.png" alt="Campus USV conversational assistant showing contextual swimming pool schedule information" width="220" />
+      <br><sub><b>Contextual information</b><br>Campus-specific schedules and live information presented in conversation.</sub>
     </td>
   </tr>
 </table>
