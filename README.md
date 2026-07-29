@@ -26,6 +26,31 @@ The application combines several functional modules into one coherent flow:
 - a campus-specific conversational assistant;
 - contextual information about university locations and services.
 
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/ai-live-information.png" alt="Campus USV contextual AI assistant showing live Auditorium information" width="245" />
+      <br><sub><b>Contextual AI assistant</b><br>Campus-specific answers, follow-up context and direct navigation actions.</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/ar-route-guidance.png" alt="Campus USV augmented-reality route guidance towards Building C" width="245" />
+      <br><sub><b>AR route guidance</b><br>3D direction arrow, waypoint breadcrumbs, remaining distance and route progress.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/map-route-preview.png" alt="Campus USV 2D map route preview with AR navigation action" width="285" />
+      <br><sub><b>Interactive 2D map</b><br>Local route preview and direct transition to augmented-reality navigation.</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/ai-location-actions.png" alt="Campus USV assistant identifying Building A and offering map and navigation actions" width="285" />
+      <br><sub><b>Location identification and actions</b><br>Entity recognition with “Show on map” and “Start navigation” options.</sub>
+    </td>
+  </tr>
+</table>
+
 ## Main features
 
 ### Interactive 2D map
