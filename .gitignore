@@ -1,0 +1,60 @@
+# Unity generated folders
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# IDE and editor files
+/.vs/
+/.idea/
+.vscode/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Android / Gradle output
+.gradle/
+*.apk
+*.aab
+*.apks
+*.keystore
+*.jks
+
+# Crash and diagnostic output
+sysinfo.txt
+crashlytics-build.properties
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*Secrets.json
+*Secrets.asset
+*Secrets.asset.meta
+ApiAISecrets.*
+
+# Archives and temporary backups
+*.zip
+*.7z
+*.rar
+*.bak
+*.tmp
